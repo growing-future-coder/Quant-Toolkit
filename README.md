@@ -1,4 +1,4 @@
-# Crypto Quant Toolkit
+# Quant Toolkit
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
@@ -11,7 +11,7 @@ A professional, modular Python toolkit for quantitative research workflows, cove
 
 ## Overview
 
-**Crypto Quant Toolkit** is designed as a compact but production-minded portfolio project to demonstrate core quant engineering capabilities:
+**Quant Toolkit** is designed as a compact but production-minded portfolio project to demonstrate core quant engineering capabilities:
 
 - Reliable historical data pipeline using **baostock** and **pandas**
 - Rule-based strategy research with a **Moving Average Crossover** backtest
@@ -53,7 +53,7 @@ The project emphasizes clarity, reproducibility, and extensibility so it can evo
 ## Project Structure
 
 ```text
-Crypto-Quant-Toolkit/
+Quant-Toolkit/
 ├── data/                         # Local datasets and generated outputs (ignored in git)
 ├── notebooks/                    # Research notebooks and exploratory analysis
 ├── strategies/
@@ -80,8 +80,8 @@ Crypto-Quant-Toolkit/
 
 ```bash
 # 1) Clone repository
-git clone https://github.com/<your-username>/Crypto-Quant-Toolkit.git
-cd Crypto-Quant-Toolkit
+git clone https://github.com/<your-username>/Quant-Toolkit.git
+cd Quant-Toolkit
 
 # 2) Create virtual environment
 python -m venv .venv
